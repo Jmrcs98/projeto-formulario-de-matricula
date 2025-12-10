@@ -17,7 +17,7 @@ Foi criado para praticar:
 O layout contém uma **coluna com o formulário** e outra **com a ilustração e texto institucional**.
 
 🔗 Veja o projeto online:  
-
+https://jmrcs98.github.io/projeto-formulario-de-matricula/
 
 ## 🔧 Tecnologias usadas
 
@@ -46,7 +46,7 @@ Abra o arquivo `index.html` diretamente no navegador.
 
 1. Clone o repositório:
    ```bash
-
+    git clone https://github.com/Jmrcs98/projeto-formulario-de-matricula.git
 
 ### Você pode acessar o design original no Figma:  
 https://www.figma.com/community/file/1365016793556649696
